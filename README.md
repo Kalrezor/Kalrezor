@@ -15,6 +15,7 @@ Estudio Ingeniería de la Ciberseguridad y vengo del desarrollo de aplicaciones 
 | Proyecto | Qué es | Tecnologías |
 | --- | --- | --- |
 | **[Tsinghe Cocina Fusión](https://github.com/Kalrezor/TFC-Tsinghe-Fusion)** · [demo](https://digitalizacion-tsinge-fusion.web.app) | Web de un restaurante: carta, reservas con aviso por correo, mesas, panel de administración y chatbot. TFC en equipo que después reforcé en seguridad: reglas de Firestore y Storage, funciones con sesión obligatoria, secretos fuera del código y limpieza del historial de git. | React, Firebase |
+| **[Arcadia Games](https://github.com/Kalrezor/Arcadia-Games-DAM-Integrador)** · [APK](https://github.com/Kalrezor/Arcadia-Games-DAM-Integrador/releases/latest) | App Android de una tienda de videojuegos: catálogo, compra y alquiler por plataforma, inventario, estadísticas e incidencias. Proyecto integrador en equipo que después reforcé en seguridad: reglas de Realtime Database reescritas (con las originales cualquier usuario podía hacerse administrador y leer los datos de todos), cuenta de administrador de demo de solo lectura bloqueada por las propias reglas y limpieza del historial de git. | Kotlin, Firebase |
 | **[FlowTrack](https://github.com/Kalrezor/Flow-Track-DAM-Integrador)** | Aplicación de escritorio de gestión financiera personal. | Java 21, Swing, SQLite |
 
 ## Tecnologías
@@ -29,4 +30,3 @@ Estudio Ingeniería de la Ciberseguridad y vengo del desarrollo de aplicaciones 
 ## Contacto
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-caloto)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alejandrocaloto1@gmail.com)
